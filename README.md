@@ -61,7 +61,12 @@ Repeated failed logins indicate suspicious authentication activity, but the avai
 
 ## Project Evidence
 
-Screenshots and dashboard export are available in the `Screenshots` folder.
+- [Failed Login Investigation](Failed_Login_Investigation.png)
+- [Login Correlation](Login_Correlation.png)
+- [Final Investigation Summary](Final_Investigation_Summary.png)
+- [Dashboard Top](Dashboard_Top.png)
+- [Dashboard Bottom](Dashboard_Bottom.png)
+- [SOC Dashboard PDF](SOC_Dashboard.pdf)
 
 ## Learning Outcomes
 
